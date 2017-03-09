@@ -1,5 +1,3 @@
-# Task
-
 Questa è una prova di creazione di task list sulla Wiki.
 
 - [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
